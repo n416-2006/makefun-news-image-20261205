@@ -1,5 +1,7 @@
 # Sum up 5 December's world news in one image
 
+Built for make.fun: https://make.fun/bounty/news-image-20261205
+
 make.fun bounty: https://make.fun/bounty/news-image-20261205
 
 ## What this is
