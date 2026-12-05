@@ -1,5 +1,9 @@
 # Sum up 5 December's world news in one image
 
+[![make.fun](https://make.fun/badge/news-image-20261205.svg)](https://make.fun/bounty/news-image-20261205)
+[![Rank](https://make.fun/badge/news-image-20261205/n416-2006/makefun-news-image-20261205/rank.svg)](https://make.fun/bounty/news-image-20261205)
+[![Reward](https://make.fun/badge/news-image-20261205/n416-2006/makefun-news-image-20261205/reward.svg)](https://make.fun/bounty/news-image-20261205)
+
 Built for make.fun: https://make.fun/bounty/news-image-20261205
 
 make.fun bounty: https://make.fun/bounty/news-image-20261205
